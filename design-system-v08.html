@@ -269,6 +269,19 @@ body{background:#e9eeea}
  .row-title,.row-value{font-size:12px}
 }
 @media(max-width:650px){.stage[data-device="auto"]{height:auto!important;overflow:visible;min-height:calc(100dvh - 112px)}}
+/* Desktop stays as dense as v0.7; touch sizing is reserved for narrow screens. */
+@container(min-width:1024px){
+ .entry .checkrow label{min-height:26px;font-size:11px}
+ .entry .card-head{margin-bottom:10px}
+ .formgrid .control,.formgrid input:not([type=hidden]),.formgrid .time-field input{height:40px;min-height:40px}
+ .entry .primary{min-height:40px;margin-top:10px}
+ .entry .form-note{font-size:10px;margin-top:6px}
+ .journal .entry-row{padding:6px 1px 6px 0}
+ .journal-head{font-size:10px;padding:5px 0 6px}
+ .row-title{font-size:12px;letter-spacing:0}
+ .row-value{font-size:12.5px}
+ .row-own{font-size:10px}
+}
 </style>
 </head>
 <body>
